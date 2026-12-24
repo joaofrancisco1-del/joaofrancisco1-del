@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="204" viewBox="0 0 880 204" role="img" aria-label="João Lucas da Silva Francisco | Engenharia da Computação, Dados e Desenvolvimento Web">
+  <title>João Lucas da Silva Francisco | Engenharia da Computação (IFPB)</title>
+  <defs>
+    <pattern id="matrix-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#0D6B2F" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade-right-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5F8F6" stop-opacity="0.96"/>
+      <stop offset="60%" stop-color="#F5F8F6" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#F5F8F6" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="accent-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D6B2F" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#0D6B2F" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0D6B2F" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="active-col-glow-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D6B2F" stop-opacity="0"/>
+      <stop offset="62%" stop-color="#0D6B2F" stop-opacity="0.08"/>
+      <stop offset="78%" stop-color="#0D6B2F" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#0D6B2F" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .cursor { animation: blink 1.15s steps(1, end) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor { animation: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="0.5" y="0.5" width="879" height="203" rx="6" fill="#F5F8F6" stroke="#C5D4CA" stroke-width="1"/>
+  <rect x="1" y="31" width="878" height="172" fill="url(#matrix-grid-light)"/>
+
+  <!-- Subtle active trail backdrop -->
+  <rect x="782" y="32" width="32" height="170" fill="url(#active-col-glow-light)"/>
+
+  <!-- Subtle right-side matrix columns -->
+  <g class="mono" font-size="11" fill="#0D6B2F" text-anchor="middle">
+    <g opacity="0.12">
+      <text x="646" y="58">01</text><text x="646" y="78">4F</text><text x="646" y="98">10</text><text x="646" y="118">9A</text><text x="646" y="138">00</text><text x="646" y="158">3C</text><text x="646" y="178">11</text>
+    </g>
+    <g opacity="0.16">
+      <text x="684" y="58">A7</text><text x="684" y="78">01</text><text x="684" y="98">E2</text><text x="684" y="118">00</text><text x="684" y="138">7B</text><text x="684" y="158">10</text><text x="684" y="178">4D</text>
+    </g>
+    <g opacity="0.24">
+      <text x="722" y="58">00</text><text x="722" y="78">1F</text><text x="722" y="98">01</text><text x="722" y="118">C8</text><text x="722" y="138">01</text><text x="722" y="158">5E</text><text x="722" y="178">00</text>
+    </g>
+    <g opacity="0.18">
+      <text x="760" y="58">3A</text><text x="760" y="78">00</text><text x="760" y="98">8C</text><text x="760" y="118">11</text><text x="760" y="138">2F</text><text x="760" y="158">01</text><text x="760" y="178">9B</text>
+    </g>
+    <g>
+      <text x="798" y="58" opacity="0.22">01</text>
+      <text x="798" y="78" opacity="0.34">7E</text>
+      <text x="798" y="98" opacity="0.50">00</text>
+      <text x="798" y="118" opacity="0.72">91</text>
+      <text x="798" y="138" opacity="0.96" fill="#094D22" font-weight="700">FF</text>
+      <text x="798" y="158" opacity="0.26">10</text>
+      <text x="798" y="178" opacity="0.16">04</text>
+    </g>
+    <g opacity="0.15">
+      <text x="836" y="58">C1</text><text x="836" y="78">10</text><text x="836" y="98">05</text><text x="836" y="118">6D</text><text x="836" y="138">00</text><text x="836" y="158">A2</text><text x="836" y="178">11</text>
+    </g>
+  </g>
+
+  <rect x="1" y="31" width="650" height="172" fill="url(#fade-right-light)"/>
+
+  <!-- Top terminal header bar -->
+  <path d="M 1 6 Q 1 1 6 1 L 874 1 Q 879 1 879 6 L 879 31 L 1 31 Z" fill="#EBF1ED"/>
+  <line x1="1" y1="31" x2="879" y2="31" stroke="#C5D4CA" stroke-width="1"/>
+
+  <text x="20" y="20" class="mono" font-size="11" fill="#0D6B2F" font-weight="700">[tty0]</text>
+  <text x="78" y="20" class="mono" font-size="11" fill="#465C4E">joao@ifpb-cg:~/github</text>
+  <text x="860" y="20" class="mono" font-size="11" fill="#52695A" text-anchor="end">campina-grande.pb // br</text>
+
+  <!-- Left accent rail -->
+  <rect x="24" y="54" width="2.5" height="122" fill="#0D6B2F"/>
+
+  <!-- Primary terminal content -->
+  <text x="42" y="68" class="mono" font-size="12" fill="#0D6B2F" font-weight="700">$</text>
+  <text x="56" y="68" class="mono" font-size="12" fill="#465C4E">whoami --verbose</text>
+
+  <text x="42" y="104" class="mono" font-size="24.5" font-weight="700" fill="#111C15" letter-spacing="-0.3">João Lucas da Silva Francisco<tspan dx="4" fill="#0D6B2F" class="cursor">_</tspan></text>
+
+  <text x="42" y="132" class="mono" font-size="13.5" fill="#0D6B2F" font-weight="600">Engenharia da Computação  ·  IFPB Campus Campina Grande</text>
+
+  <rect x="42" y="146" width="545" height="1" fill="url(#accent-line-light)"/>
+
+  <text x="42" y="170" class="mono" font-size="12" fill="#3B5043">dados &amp; bi<tspan dx="10" fill="#8DA395">|</tspan><tspan dx="10">python / sql</tspan><tspan dx="10" fill="#8DA395">|</tspan><tspan dx="10">web &amp; desktop</tspan><tspan dx="10" fill="#8DA395">|</tspan><tspan dx="10">sistemas embarcados</tspan></text>
+</svg>
