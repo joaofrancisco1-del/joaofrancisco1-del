@@ -13,7 +13,7 @@ Coordeno frentes de hardware e software no Polo de Tecnologia IEEE (IFPB), atuo 
 | Projeto | Escopo | Stack |
 | :--- | :--- | :--- |
 | [Foco](https://github.com/joaofrancisco1-del/Foco) | Aplicativo offline web e desktop (Electron) para estudo por tags, cronômetro/Pomodoro, mapas mentais, revisão espaçada e painéis de indicadores | JavaScript, Electron, HTML/CSS, IndexedDB, JSON |
-| Autism Mind | Plataforma web educacional (PWA) para professores de sala regular e AEE, com editor PECS, modo offline, controles de privacidade (LGPD) e testes automatizados | JavaScript, PWA, SQL, PostgreSQL (Supabase), IndexedDB |
+| [Autism Mind](https://github.com/joaofrancisco1-del/Autism-Mind) | Plataforma web educacional (PWA) para professores de sala regular e AEE, com editor PECS, modo offline, controles de privacidade (LGPD) e testes automatizados | JavaScript, PWA, SQL, PostgreSQL (Supabase), IndexedDB |
 | Análise de Dados e Estatística | Limpeza, testes estatísticos e visualização em bases reais com mais de 91 mil registros (Rhode Island e DATATRAN/PRF 2024–2025) | Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn |
 | [Higia / MGD Atendimento Clínico](https://github.com/alexsander14159/Higia) | Colaboração em aplicativo desktop Electron com 19 escalas clínicas estruturadas, persistência local e suíte de testes | JavaScript, Electron, Node.js, ESLint |
 | [miniprojeto-atividades-de-Python](https://github.com/joaofrancisco1-del/miniprojeto-atividades-de-Python) e [pandas](https://github.com/joaofrancisco1-del/pandas) | Exercícios práticos em Python, lógica, manipulação de tabelas e séries temporais | Python, Pandas |
