@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="João Lucas da Silva Francisco | Engenharia da Computação, Dados e Desenvolvimento Web" src="./assets/header-dark.svg" width="100%" />
-</picture>
+![João Lucas da Silva Francisco | Engenharia da Computação, Dados e Desenvolvimento Web](./assets/header-dark.svg)
 
 Estudante de Engenharia da Computação no IFPB (Campus Campina Grande) e técnico em Automação Industrial. Trabalho com análise de dados em Python e SQL, aplicações web e desktop em JavaScript e projetos com hardware e sensores.
 
