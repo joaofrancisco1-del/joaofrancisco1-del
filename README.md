@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jo%C3%A3o-lucas-da-silva-francisco-392822318/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:lucas.francisco.cnv@gmail.com"><img src="./assets/btn-email.svg" alt="Email" /></a>
+  <a href="mailto:lucas4profissional2cnv@gmail.com"><img src="./assets/btn-email.svg" alt="Email" /></a>
   &nbsp;
   <a href="https://github.com/joaofrancisco1-del?tab=repositories"><img src="./assets/btn-repos.svg" alt="Repositórios" /></a>
 </p>
@@ -88,5 +88,5 @@ const joao = {
 ```
 
 <p align="center">
-  <img src="./assets/footer-matrix.svg" alt="EOF joao@ifpb-cg:~/github — Campina Grande, PB" width="100%" />
+  <img src="./assets/footer-matrix.svg" alt="EOF lucas4profissional2cnv@gmail.com — Campina Grande, PB" width="100%" />
 </p>
