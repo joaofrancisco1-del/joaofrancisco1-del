@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="32" viewBox="0 0 104 32" role="img" aria-label="EMAIL">
+  <rect x="0.5" y="0.5" width="103" height="31" rx="5" fill="#0F1512" stroke="#1E2D24" stroke-width="1"/>
+  <rect x="1" y="1" width="3" height="30" rx="1.5" fill="#00FF41"/>
+  <text x="16" y="20" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#39D353">[@]</text>
+  <text x="46.5" y="20" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#D6E2DA">EMAIL</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="Linguagens e indicadores tecnicos">
+  <title>Indicadores e Linguagens — Joao Lucas</title>
+
+  <!-- Left Card: Languages -->
+  <rect x="0.5" y="0.5" width="431" height="235" rx="6" fill="#0A0E0C" stroke="#1E2D24" stroke-width="1"/>
+  <path d="M 1 6 Q 1 1 6 1 L 426 1 Q 431 1 431 6 L 431 32 L 1 32 Z" fill="#0F1512"/>
+  <line x1="1" y1="32" x2="431" y2="32" stroke="#1E2D24" stroke-width="1"/>
+  <text x="18" y="20" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#39D353">[lang]</text>
+  <text x="68" y="20" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7D9385">distribuição nos repositórios públicos</text>
+
+  <!-- Donut ring -->
+  <circle cx="92" cy="136" r="52" fill="none" stroke="#131E18" stroke-width="13"/>
+  <circle cx="92" cy="136" r="52" fill="none" stroke="#00FF41" stroke-width="13" stroke-dasharray="221.33 105.40" stroke-dashoffset="-0.00" transform="rotate(-90 92 136)"/>
+  <circle cx="92" cy="136" r="52" fill="none" stroke="#39D353" stroke-width="13" stroke-dasharray="60.58 266.15" stroke-dashoffset="-222.83" transform="rotate(-90 92 136)"/>
+  <circle cx="92" cy="136" r="52" fill="none" stroke="#248F47" stroke-width="13" stroke-dasharray="25.29 301.43" stroke-dashoffset="-284.90" transform="rotate(-90 92 136)"/>
+  <circle cx="92" cy="136" r="52" fill="none" stroke="#186634" stroke-width="13" stroke-dasharray="11.90 314.83" stroke-dashoffset="-311.70" transform="rotate(-90 92 136)"/>
+  <circle cx="92" cy="136" r="52" fill="none" stroke="#7D9385" stroke-width="13" stroke-dasharray="1.50 325.23" stroke-dashoffset="-325.09" transform="rotate(-90 92 136)"/>
+  <text x="92" y="134" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#E6F2EA" text-anchor="middle">07</text>
+  <text x="92" y="150" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#7D9385" text-anchor="middle">REPOS</text>
+
+  <!-- Language bars -->
+  <circle cx="182" cy="76" r="3.5" fill="#00FF41"/>  <text x="193" y="80" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#D6E2DA">JavaScript</text>  <text x="408" y="80" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7D9385" text-anchor="end">68.2%</text>  <rect x="193" y="86" width="215" height="4" rx="2" fill="#131E18"/>  <rect x="193" y="86" width="146" height="4" rx="2" fill="#00FF41"/>
+  <circle cx="182" cy="106" r="3.5" fill="#39D353"/>  <text x="193" y="110" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#D6E2DA">Python</text>  <text x="408" y="110" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7D9385" text-anchor="end">19.0%</text>  <rect x="193" y="116" width="215" height="4" rx="2" fill="#131E18"/>  <rect x="193" y="116" width="40" height="4" rx="2" fill="#39D353"/>
+  <circle cx="182" cy="136" r="3.5" fill="#248F47"/>  <text x="193" y="140" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#D6E2DA">CSS</text>  <text x="408" y="140" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7D9385" text-anchor="end">8.2%</text>  <rect x="193" y="146" width="215" height="4" rx="2" fill="#131E18"/>  <rect x="193" y="146" width="17" height="4" rx="2" fill="#248F47"/>
+  <circle cx="182" cy="166" r="3.5" fill="#186634"/>  <text x="193" y="170" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#D6E2DA">HTML</text>  <text x="408" y="170" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7D9385" text-anchor="end">4.1%</text>  <rect x="193" y="176" width="215" height="4" rx="2" fill="#131E18"/>  <rect x="193" y="176" width="8" height="4" rx="2" fill="#186634"/>
+  <circle cx="182" cy="196" r="3.5" fill="#7D9385"/>  <text x="193" y="200" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#D6E2DA">SQL / PLpgSQL</text>  <text x="408" y="200" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7D9385" text-anchor="end">0.5%</text>  <rect x="193" y="206" width="215" height="4" rx="2" fill="#131E18"/>  <rect x="193" y="206" width="3" height="4" rx="2" fill="#7D9385"/>
+
+  <!-- Right Card: Engineering Telemetry -->
+  <rect x="448.5" y="0.5" width="431" height="235" rx="6" fill="#0A0E0C" stroke="#1E2D24" stroke-width="1"/>
+  <path d="M 449 6 Q 449 1 454 1 L 874 1 Q 879 1 879 6 L 879 32 L 449 32 Z" fill="#0F1512"/>
+  <line x1="449" y1="32" x2="879" y2="32" stroke="#1E2D24" stroke-width="1"/>
+  <text x="466" y="20" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#39D353">[sys]</text>
+  <text x="510" y="20" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7D9385">atuação técnica e produção verificada</text>
+
+  <!-- 3 KPI Mini-Cards -->
+  <rect x="466" y="48" width="124" height="58" rx="5" fill="#0F1512" stroke="#1E2D24" stroke-width="1"/>
+  <text x="480" y="74" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#00FF41">60+</text>
+  <text x="480" y="94" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7D9385">alunos (CNV)</text>
+
+  <rect x="602" y="48" width="124" height="58" rx="5" fill="#0F1512" stroke="#1E2D24" stroke-width="1"/>
+  <text x="616" y="74" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#00FF41">12+</text>
+  <text x="616" y="94" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7D9385">projetos IC</text>
+
+  <rect x="738" y="48" width="124" height="58" rx="5" fill="#0F1512" stroke="#1E2D24" stroke-width="1"/>
+  <text x="752" y="74" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#00FF41">05</text>
+  <text x="752" y="94" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7D9385">artigos CONEDU</text>
+
+  <!-- Verified Terminal Log Lines -->
+  <line x1="466" y1="122" x2="862" y2="122" stroke="#16221B" stroke-width="1"/>
+  <text x="466" y="143" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#39D353">&gt;</text>
+  <text x="480" y="143" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#D6E2DA">Coordenação HW/SW · Polo de Tecnologia IEEE (IFPB)</text>
+
+  <text x="466" y="167" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#39D353">&gt;</text>
+  <text x="480" y="167" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#D6E2DA">1º lugar · Hackathon Alpargatas (Educador do Ano)</text>
+
+  <text x="466" y="191" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#39D353">&gt;</text>
+  <text x="480" y="191" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#D6E2DA">91k+ registros analisados · Rhode Island e PRF</text>
+
+  <text x="466" y="215" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#39D353">&gt;</text>
+  <text x="480" y="215" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#D6E2DA">VIRTUS / UFCG (EMBRAPII) · Sensoriamento (30h)</text>
+</svg>

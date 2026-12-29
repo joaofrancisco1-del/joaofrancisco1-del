@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="54" viewBox="0 0 880 54" role="img" aria-label="Rodape terminal Matrix">
+  <defs>
+    <linearGradient id="f-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00FF41" stop-opacity="0.55"/>
+      <stop offset="75%" stop-color="#39D353" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="53" rx="6" fill="#0A0E0C" stroke="#1E2D24" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="1.5" fill="url(#f-line)"/>
+  <text x="440" y="21" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#1D472A" text-anchor="middle" letter-spacing="1.5">01001010 01001100 00101111 01001001 01000110 01010000 01000010 00100000 01000011 01000111 00101110 01010000 01000010</text>
+  <text x="20" y="40" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#39D353">EOF</text>
+  <text x="52" y="40" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#7D9385">joao@ifpb-cg:~/github</text>
+  <text x="860" y="40" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5D7867" text-anchor="end">Campina Grande, PB · Brasil</text>
+</svg>
