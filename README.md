@@ -50,7 +50,7 @@ const joao = {
 
 </td>
     <td width="37%" align="center" valign="middle">
-      <img src="./assets/desk-matrix.jpg" alt="Ambiente de desenvolvimento em estética terminal Matrix" width="100%" />
+      <img src="./assets/brain-matrix.gif" alt="Cérebro anatômico em estilo Matrix com sinapses em verde fósforo e chuva binária" width="100%" />
     </td>
   </tr>
 </table>
