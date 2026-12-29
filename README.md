@@ -10,6 +10,8 @@ Coordeno frentes de hardware e software no Polo de Tecnologia IEEE (IFPB), atuo 
 | :--- | :--- | :--- |
 | [Foco](https://github.com/joaofrancisco1-del/Foco) | Aplicativo offline web e desktop (Electron) para estudo por tags, cronômetro/Pomodoro, mapas mentais, revisão espaçada e painéis de indicadores | JavaScript, Electron, HTML/CSS, IndexedDB, JSON |
 | [Autism Mind](https://github.com/joaofrancisco1-del/Autism-Mind) | Plataforma web educacional (PWA) para professores de sala regular e AEE, com editor PECS, modo offline, controles de privacidade (LGPD) e testes automatizados | JavaScript, PWA, SQL, PostgreSQL (Supabase), IndexedDB |
+| [Lia em Matematics](https://github.com/joaofrancisco1-del/Lia-em-Matematics) | Jogo educacional 2D em pixel art (Construct 3 Free Edition, 50/50 eventos) com exploração top-down em 7 zonas, quebra-cabeças e batalha por turnos para prática das quatro operações básicas | Construct 3, Pixel Art, JSON, HTML5 Canvas, Python |
+| [Pac-Man (Scratch)](https://github.com/joaofrancisco1-del/PacMan-Scratch) | Implementação do clássico Pac-Man em blocos nativos do Scratch 3.0 (2.928 blocos) com mapa em grade 23x17, buffer de curva, loop a 30 FPS e IA individual para os quatro fantasmas | Scratch 3.0, Tilemap, Lógica em Blocos |
 | Análise de Dados e Estatística | Limpeza, testes estatísticos e visualização em bases reais com mais de 91 mil registros (Rhode Island e DATATRAN/PRF 2024–2025) | Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn |
 | [Higia / MGD Atendimento Clínico](https://github.com/alexsander14159/Higia) | Colaboração em aplicativo desktop Electron com 19 escalas clínicas estruturadas, persistência local e suíte de testes | JavaScript, Electron, Node.js, ESLint |
 | [miniprojeto-atividades-de-Python](https://github.com/joaofrancisco1-del/miniprojeto-atividades-de-Python) e [pandas](https://github.com/joaofrancisco1-del/pandas) | Exercícios práticos em Python, lógica, manipulação de tabelas e séries temporais | Python, Pandas |
@@ -20,6 +22,7 @@ Coordeno frentes de hardware e software no Polo de Tecnologia IEEE (IFPB), atuo 
 dados       Python (Pandas, NumPy, SciPy, Matplotlib, Seaborn) · SQL · Excel · Jupyter
 bancos      PostgreSQL (Supabase) · IndexedDB · modelagem relacional · CSV / XLSX / Parquet
 web/app     JavaScript (ES6+) · Node.js · HTML5 · CSS3 · PWA · Electron · REST APIs
+jogos       Construct 3 · Scratch 3.0 · Pixel Art (LibreSprite) · HTML5 Canvas
 sistemas    C · C++ · Java · Arduino · ESP32 · Linux · Git
 rotina      Kanban (Trello) · Notion · testes automatizados (Node) · ESLint
 ```
