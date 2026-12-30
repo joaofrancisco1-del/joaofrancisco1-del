@@ -15,7 +15,7 @@
   <circle cx="92" cy="136" r="52" fill="none" stroke="#248F47" stroke-width="13" stroke-dasharray="25.29 301.43" stroke-dashoffset="-284.90" transform="rotate(-90 92 136)"/>
   <circle cx="92" cy="136" r="52" fill="none" stroke="#186634" stroke-width="13" stroke-dasharray="11.90 314.83" stroke-dashoffset="-311.70" transform="rotate(-90 92 136)"/>
   <circle cx="92" cy="136" r="52" fill="none" stroke="#7D9385" stroke-width="13" stroke-dasharray="1.50 325.23" stroke-dashoffset="-325.09" transform="rotate(-90 92 136)"/>
-  <text x="92" y="134" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#E6F2EA" text-anchor="middle">07</text>
+  <text x="92" y="134" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#E6F2EA" text-anchor="middle">08</text>
   <text x="92" y="150" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#7D9385" text-anchor="middle">REPOS</text>
 
   <!-- Language bars -->
